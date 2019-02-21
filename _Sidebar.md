@@ -1,4 +1,4 @@
-# ToC
+# Contents
 * **User Guide**
   * [[Supported imports]]
   * [[FAQ]]
