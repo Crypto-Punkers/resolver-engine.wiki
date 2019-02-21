@@ -1,1 +1,1 @@
-Visit our [Homepage](https://punkers.co/) and feel free to get in touch with us via [Drift](https://drift.me/olaf3)!
+Visit our [Homepage](https://punkers.co/) and feel free to get in touch via [Drift](https://drift.me/olaf3)!
