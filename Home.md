@@ -1,6 +1,4 @@
 <p align="center">
   <img src="images/RE_logo.png">
-  <p align="center">Experimenting</p>
+  <p align="center">Welcome to the resolver-engine wiki!</p>
 </p>
-[[/images/CP_logo.png]]
-Welcome to the resolver-engine wiki!
