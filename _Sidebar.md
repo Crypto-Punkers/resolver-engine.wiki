@@ -1,4 +1,4 @@
-# Table of Contents
+# ToC
 * **User Guide**
   * [[FAQ]]
 * **Developer's Guide**
